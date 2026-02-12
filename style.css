@@ -1,0 +1,63 @@
+/* Quitamos márgenes por defecto */
+body {
+    margin: 0;
+    display: flex; /* Para que los contenedores queden lado a lado */
+}
+
+
+#contenedor-1,
+#contenedor-2 {
+    width: 50%;
+    height: 100vh;
+}
+
+/* Primer contenedor */
+#contenedor-1 {
+    position: relative; 
+    border: 3px solid black;
+    background-color: #f2f2f2;
+}
+
+/* Segundo contenedor flex */
+#contenedor-2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color: #e0f7fa;
+}
+
+/* Clase general para los 9 elementos del primer contenedor */
+.cuadrado {
+    background-color: lightblue;
+    width: 60px;
+    height: 60px;
+    position: absolute;
+}
+
+/* Posiciones individuales */
+.c1 { top: 20px; left: 20px; }
+.c2 { top: 20px; left: 120px; }
+.c3 { top: 20px; left: 220px; }
+
+.c4 { top: 120px; left: 20px; }
+.c5 { top: 120px; left: 120px; }
+.c6 { top: 120px; left: 220px; }
+
+.c7 { top: 220px; left: 20px; }
+.c8 { top: 220px; left: 120px; }
+.c9 { top: 220px; left: 220px; }
+
+/* El circulo es este */
+#especial {
+    background-color: red;
+    border-radius: 100%;
+}
+
+/* Elementos del segundo contenedor */
+.flex-item {
+    width: 80px;
+    height: 80px;
+    background-color: orange;
+    margin: 10px;
+}
